@@ -58,4 +58,4 @@ Here are the tools I am focusing on in my learning plan.
 I'm actively building my network and am open to connecting with other developers and professionals in the AI space.
 
 - 📧 **Email:** `pouya.akbari.dev@gmail.com`
-- 💼 **LinkedIn:** `[Your LinkedIn Profile URL Here]`
+- 💼 **LinkedIn:** `linkedin.com/in/pouyaakbari`
